@@ -139,7 +139,7 @@ the indexes rather than typed here.
 - [awesome-copilot-agent-skills](https://github.com/kesslernity/awesome-copilot-agent-skills): the skills, in a discipline tree, for Microsoft 365 Copilot
 - [awesome-mistral-vibe-skills](https://github.com/kesslernity/awesome-mistral-vibe-skills): the same skills, flattened, for Mistral Vibe
 - [awesome-mistral-vibe-agents](https://github.com/kesslernity/awesome-mistral-vibe-agents): the agent profiles, each checked against the loader
-- [awesome-mistral-vibe-prompts](https://github.com/kesslernity/awesome-mistral-vibe-prompts): the prompts, for Vibe Work, scheduled tasks and Chat
+- [awesome-mistral-vibe-prompts](https://github.com/kesslernity/awesome-mistral-vibe-prompts): the prompts, for Vibe Work, scheduled tasks and the legacy Chat tab
 
 ---
 
