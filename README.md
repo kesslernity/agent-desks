@@ -145,3 +145,11 @@ the indexes rather than typed here.
 
 CC BY-SA 4.0. Independent and vendor neutral. Not affiliated with, or endorsed by, Microsoft or
 Mistral AI.
+
+---
+
+Free to use under this repository's license. No account, no email.
+
+Running Copilot inside one organization? Ready-made rollout, cost and agent-security kits: [kesslernity.com/store](https://www.kesslernity.com/store?utm_source=github&utm_medium=readme&utm_campaign=agent-desks&utm_content=footer)
+
+Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=agent-desks&utm_content=footer) licenses the kits for paid client work.
