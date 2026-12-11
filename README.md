@@ -12,6 +12,10 @@ access and how they schedule things, so the same pack will not produce identical
 both. The claim is that you do not have to redesign the desk to move it, not that the model
 will answer the same way.
 
+**Start here, free:** [AI Exit Drill, free sample](https://store.kesslernity.com/l/ai-exit-drill-sample?utm_source=github&utm_medium=readme&utm_campaign=agent-desks&utm_content=first_screen_free): practise switching AI vendors before your contract is renewed.
+
+**Running more than one AI platform?** [The AI Champion's Playbook](https://store.kesslernity.com/l/ryymlf/CHAMP26?utm_source=github&utm_medium=readme&utm_campaign=agent-desks&utm_content=first_screen_paid): a manual for the person who ended up leading AI at work, on any vendor. Use code CHAMP26 for 15% off until 31 December 2026: $33.15.
+
 ## The packs
 
 <!-- generated:begin -->
